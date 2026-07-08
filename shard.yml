@@ -1,0 +1,12 @@
+name: json_patch
+version: 1.0.0
+
+authors:
+  - Ali Naqvi <syed.alinaqvi@gmail.com>
+
+description: |
+  A Crystal shard for JSON patches and diffs — implements RFC 6902 (JSON Patch), RFC 6901 (JSON Pointer), RFC 7396 (Merge Patch), and diff generation on stdlib JSON::Any. No external dependencies.
+
+license: MIT
+
+crystal: ~> 1.0
